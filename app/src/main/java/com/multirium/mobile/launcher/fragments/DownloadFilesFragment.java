@@ -29,7 +29,7 @@ public class DownloadFilesFragment extends Fragment {
     private LauncherDownloadBinding binding;
 
     private static final String URL =
-            "https://www.dropbox.com/scl/fi/fv4omcf3xewjeamppml7v/cache.zip?rlkey=87g8hsqwxngnydchb5vr3wvbj&st=xunedfwy&dl=1";
+                        "https://drive.google.com/uc?export=download&id=1Dlc9RxQHrlIDQFPlpHuc58TpwR6Eytpl";
 
     @Override
     public View onCreateView(
