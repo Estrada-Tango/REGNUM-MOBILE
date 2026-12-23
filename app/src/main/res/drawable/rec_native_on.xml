@@ -1,0 +1,1 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"><item><shape><size android:width="24dp" android:height="24dp"/><solid android:color="#FF30CB13"/><corners android:radius="5dp"/></shape></item><item android:gravity="center" android:width="18dp" android:height="18dp" android:drawable="@drawable/rec_native_tick"/></layer-list>

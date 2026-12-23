@@ -1,0 +1,221 @@
+{
+  "version": 4,
+  "items": [
+    {
+      "id": 1,
+      "name": "Сим-карта",
+      "icon": "lr_game_inventory_inv_simcard",
+      "description": "Установка или извлечение SIM-карты.",
+      "grams": 100,
+      "price": 100,
+      "maxStack": 1
+    },
+    {
+      "id": 2,
+      "name": "Бургер",
+      "icon": "lr_game_inventory_inv_burger",
+      "description": "Восстанавливает 25 единиц сытости.",
+      "grams": 250,
+      "price": 30,
+      "maxStack": 20
+    },
+    {
+      "id": 3,
+      "name": "Аптечка",
+      "icon": "lr_game_inventory_inv_heal",
+      "description": "Восстанавливает до 40 HP.",
+      "grams": 300,
+      "price": 100,
+      "maxStack": 10
+    },
+    {
+      "id": 4,
+      "name": "Ремкомплект",
+      "icon": "lr_game_inventory_inv_repair",
+      "description": "Ремонтирует транспорт, если вы за рулём.",
+      "grams": 1500,
+      "price": 200,
+      "maxStack": 5
+    },
+    {
+      "id": 5,
+      "name": "Бронежилет",
+      "icon": "lr_game_inventory_inv_steel_arm",
+      "description": "Восстанавливает броню до 100.",
+      "grams": 3000,
+      "price": 300,
+      "maxStack": 1
+    },
+    {
+      "id": 6,
+      "name": "Сэндвич",
+      "icon": "lr_game_inventory_inv_sandwith",
+      "description": "Восстанавливает 15 единиц сытости.",
+      "grams": 350,
+      "price": 40,
+      "maxStack": 20
+    },
+    {
+      "id": 7,
+      "name": "Тыква",
+      "icon": "lr_game_halloween_event_halloween_event_pumpkin_icon",
+      "description": "Восстанавливает 20 единиц сытости.",
+      "grams": 500,
+      "price": 15,
+      "maxStack": 20
+    },
+    {
+      "id": 8,
+      "name": "Скин 23",
+      "icon": "reg_skin",
+      "description": "Меняет внешний вид персонажа на скин 23.",
+      "grams": 100,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 9,
+      "name": "Кепка",
+      "icon": "lr_game_inventory_inv_cap4",
+      "description": "Надеть или снять аксессуар.",
+      "grams": 200,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 10,
+      "name": "Набор аптечек",
+      "icon": "lr_game_donate_treasure_0",
+      "description": "Открыть: три аптечки.",
+      "grams": 900,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 11,
+      "name": "Пицца",
+      "icon": "lr_game_inventory_inv_pizza",
+      "description": "Восстанавливает 35 единиц сытости.",
+      "grams": 500,
+      "price": 50,
+      "maxStack": 10
+    },
+    {
+      "id": 12,
+      "name": "Адреналин",
+      "icon": "lr_game_inventory_inv_adrenaline",
+      "description": "Тестовый эффект: восстанавливает до 20 HP.",
+      "grams": 100,
+      "price": 50,
+      "maxStack": 10
+    },
+    {
+      "id": 13,
+      "name": "Зелье здоровья",
+      "icon": "lr_game_inventory_inv_potion_health",
+      "description": "Тестовый эффект: восстанавливает здоровье до 100.",
+      "grams": 300,
+      "price": 100,
+      "maxStack": 5
+    },
+    {
+      "id": 14,
+      "name": "Зелье сытости",
+      "icon": "lr_game_inventory_inv_potion_satiety",
+      "description": "Тестовый эффект: восстанавливает 50 единиц сытости.",
+      "grams": 300,
+      "price": 70,
+      "maxStack": 5
+    },
+    {
+      "id": 15,
+      "name": "Platinum VIP на 1 месяц",
+      "icon": "lr_game_shared_platinum_vip",
+      "description": "Активирует VIP на 30 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 16,
+      "name": "Platinum VIP на 1 неделю",
+      "icon": "lr_game_shared_platinum_vip",
+      "description": "Активирует VIP на 7 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 17,
+      "name": "Platinum VIP на 3 дня",
+      "icon": "lr_game_shared_platinum_vip",
+      "description": "Активирует VIP на 3 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 18,
+      "name": "Gold VIP на 1 месяц",
+      "icon": "lr_game_shared_gold_vip",
+      "description": "Активирует VIP на 30 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 19,
+      "name": "Gold VIP на 1 неделю",
+      "icon": "lr_game_shared_gold_vip",
+      "description": "Активирует VIP на 7 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 20,
+      "name": "Gold VIP на 3 дня",
+      "icon": "lr_game_shared_gold_vip",
+      "description": "Активирует VIP на 3 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 21,
+      "name": "Silver VIP на 1 месяц",
+      "icon": "lr_game_shared_silver_vip",
+      "description": "Активирует VIP на 30 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 22,
+      "name": "Silver VIP на 1 неделю",
+      "icon": "lr_game_shared_silver_vip",
+      "description": "Активирует VIP на 7 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 23,
+      "name": "Silver VIP на 3 дня",
+      "icon": "lr_game_shared_silver_vip",
+      "description": "Активирует VIP на 3 дней. Проверка: /vip.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    },
+    {
+      "id": 24,
+      "name": "Слот для авто",
+      "icon": "lr_game_donate_donate_veh_slot",
+      "description": "Увеличивает лимит личного автопарка на 1.",
+      "grams": 0,
+      "price": 0,
+      "maxStack": 1
+    }
+  ]
+}

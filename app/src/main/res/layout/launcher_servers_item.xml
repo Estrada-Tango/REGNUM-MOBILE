@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.multirium.mobile.launcher.LrServerCardLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/launcherServersItem" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layoutDirection="ltr" android:clickable="true" android:focusable="true">
+    <TextView android:id="@+id/launcherServersItemName" android:layout_width="376px" android:layout_height="48px"
+        android:layout_marginLeft="20px" android:layout_marginTop="14px" android:layout_gravity="top|left"
+        android:textSize="38px" android:fontFamily="@font/akrobat_extra_bold" android:textStyle="bold"
+        android:textColor="#FFE1E1D9" android:textAllCaps="true" android:gravity="center_vertical|left"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end" />
+    <ImageView android:id="@+id/lr42_server_signal" android:layout_width="26px" android:layout_height="23px"
+        android:layout_marginLeft="20px" android:layout_marginTop="70px" android:layout_gravity="top|left"
+        android:src="@drawable/lr42_server_signal" android:scaleType="fitCenter" android:contentDescription="@null" />
+    <TextView android:id="@+id/lr42_server_status" android:layout_width="344px" android:layout_height="30px"
+        android:layout_marginLeft="51px" android:layout_marginTop="66px" android:layout_gravity="top|left"
+        android:textSize="17px" android:textColor="#FFCFD7D4" android:fontFamily="@font/roboto_medium"
+        android:gravity="center_vertical|left" android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/lr42_server_bonus" android:layout_width="115px" android:layout_height="38px"
+        android:layout_marginLeft="281px" android:layout_marginTop="17px" android:layout_gravity="top|left"
+        android:textSize="18px" android:textColor="#FFFFFFFF" android:gravity="center" android:includeFontPadding="false"
+        android:fontFamily="@font/roboto_medium" android:singleLine="true" android:ellipsize="end" android:visibility="gone" />
+    <TextView android:id="@+id/lr42_server_load_label" android:layout_width="270px" android:layout_height="27px"
+        android:layout_marginLeft="20px" android:layout_marginTop="115px" android:layout_gravity="top|left"
+        android:text="Загруженность:" android:textSize="18px" android:textColor="#FFD2D4D1" android:fontFamily="@font/roboto_regular"
+        android:gravity="center_vertical|left" android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/lr42_server_percent" android:layout_width="110px" android:layout_height="27px"
+        android:layout_marginLeft="286px" android:layout_marginTop="115px" android:layout_gravity="top|left"
+        android:textSize="18px" android:textColor="#FFD2D4D1" android:fontFamily="@font/roboto_regular"
+        android:gravity="center_vertical|right" android:includeFontPadding="false" android:singleLine="true" />
+    <com.multirium.mobile.launcher.LrServerLoadBar android:id="@+id/launcherServersItemProgress"
+        android:layout_width="376px" android:layout_height="17px" android:layout_marginLeft="20px"
+        android:layout_marginTop="150px" android:layout_gravity="top|left" android:importantForAccessibility="no" />
+</com.multirium.mobile.launcher.LrServerCardLayout>

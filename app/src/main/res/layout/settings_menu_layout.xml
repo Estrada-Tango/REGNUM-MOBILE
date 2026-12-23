@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/settings_menu_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:layoutDirection="ltr" android:background="#E6282C2F" android:clickable="true" android:focusable="true">
+ <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="104">
+  <TextView android:id="@+id/settings_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_gravity="center" android:gravity="center" android:includeFontPadding="false" android:text="НАСТРОЙКИ" android:textColor="#FFFFFF" android:textSize="@dimen/lr_title_text" android:fontFamily="sans-serif" android:textStyle="bold"/>
+  <LinearLayout android:id="@+id/default_settings" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_gravity="end|center_vertical" android:layout_marginEnd="@dimen/lr_outer_margin" android:gravity="center_vertical" android:clickable="true" android:focusable="true" android:orientation="horizontal">
+   <ImageView android:layout_width="@dimen/lr_gear" android:layout_height="@dimen/lr_gear" android:src="@drawable/lr_settings_gear" android:importantForAccessibility="no"/>
+   <TextView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="@dimen/lr_reset_gap" android:gravity="center_vertical" android:text="По умолчанию" android:fontFamily="@font/akrobat_bold" android:textColor="#FFFFFF" android:textSize="@dimen/lr_reset_text"/>
+  </LinearLayout>
+ </FrameLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="634" android:orientation="horizontal" android:baselineAligned="false">
+  <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="44"/>
+  <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="390" android:orientation="vertical">
+   <androidx.recyclerview.widget.RecyclerView android:id="@+id/category_rc" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="370" android:overScrollMode="never"/>
+   <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="110"/>
+   <LinearLayout android:id="@+id/back_btn" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="112" android:background="@drawable/lr_settings_category_on" android:orientation="horizontal" android:gravity="center" android:clickable="true" android:focusable="true">
+    <ImageView android:layout_width="@dimen/lr_back_icon" android:layout_height="@dimen/lr_back_icon" android:src="@drawable/lr_settings_back" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/settings_back_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="@dimen/lr_back_gap" android:gravity="center_vertical" android:text="НАЗАД" android:textColor="#FFFFFF" android:fontFamily="@font/akrobat_extra_bold" android:textSize="@dimen/lr_back_text"/>
+   </LinearLayout>
+   <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="42"/>
+  </LinearLayout>
+  <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="42"/>
+  <FrameLayout android:id="@+id/settings_container" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1302" android:background="@drawable/lr_settings_panel">
+   <androidx.recyclerview.widget.RecyclerView android:id="@+id/settings_rc" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/lr_panel_inset_x" android:layout_marginEnd="@dimen/lr_panel_right" android:layout_marginTop="@dimen/lr_panel_inset_y" android:layout_marginBottom="@dimen/lr_panel_inset_y" android:paddingEnd="@dimen/lr_scroll_pad" android:scrollbars="vertical" android:scrollbarStyle="insideInset" android:scrollbarThumbVertical="@drawable/lr_settings_scroll" android:scrollbarSize="@dimen/lr_scroll_width" android:fadeScrollbars="false" android:overScrollMode="never"/>
+  </FrameLayout>
+  <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="44"/>
+ </LinearLayout>
+ <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="62">
+  <TextView android:id="@+id/settings_restart_hint" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_gravity="end" android:layout_marginEnd="@dimen/lr_outer_margin" android:gravity="center_vertical" android:textColor="#A8E4E7" android:textSize="@dimen/lr_reset_text" android:fontFamily="@font/akrobat_bold" android:visibility="gone"/>
+ </FrameLayout>
+</LinearLayout>

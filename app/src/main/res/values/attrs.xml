@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="PercentRecyclerView">
+        <attr name="itemWidthPercent" format="float" />
+        <attr name="itemHeightPercent" format="float" />
+        <attr name="itemHeightMultiplier" format="float" />
+        <attr name="marginTopPercent" format="float" />
+        <attr name="marginBottomPercent" format="float" />
+        <attr name="marginLeftPercent" format="float" />
+        <attr name="marginRightPercent" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="ColorizedTextView">
+        <attr name="android:text" />
+    </declare-styleable>
+
+    <declare-styleable name="FadingEdgeLayout">
+        <attr name="fel_edge" format="integer">
+            <flag name="top" value="1"/>
+            <flag name="bottom" value="2"/>
+            <flag name="left" value="4"/>
+            <flag name="right" value="8"/>
+        </attr>
+        <attr name="fel_size_top" format="dimension"/>
+        <attr name="fel_size_bottom" format="dimension"/>
+        <attr name="fel_size_left" format="dimension"/>
+        <attr name="fel_size_right" format="dimension"/>
+    </declare-styleable>
+
+    <declare-styleable name="SpeedometerView">
+        <attr name="speed_maxSpeed" format="integer" />
+        <attr name="speed_currentSpeed" format="integer" />
+        <attr name="speed_font" format="reference" />
+        <attr name="speed_arcWidth" format="dimension" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android"><item android:state_selected="true" android:drawable="@drawable/lr_old_hazards_on" /><item android:drawable="@drawable/lr_game_speedometer_old_speedometer_ablinker_off" /></selector>

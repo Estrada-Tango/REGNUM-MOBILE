@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFBDB6E" />
+    <corners android:radius="@dimen/lr_track_radius" />
+</shape>

@@ -1,0 +1,819 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/launcherMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/game_loading_screen" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/launcher_main_fade"
+        app:layout_constraintEnd_toStartOf="@+id/guideLeft"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.25" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.78" />
+
+    <ImageView
+        android:id="@+id/newsBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/launcher_main_news"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.125"
+        app:layout_constraintHorizontal_bias="0.011"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.028" />
+
+    <TextView
+        android:id="@+id/launcherMainServerTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:text="ВЫБОР СЕРВЕРА"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.0314"
+        app:layout_constraintHorizontal_bias="0.023"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.04"
+        app:layout_constraintWidth_percent="0.1843" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/launcherMainCurrentServer"
+        android:layout_width="165dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="320dp"
+        android:background="@drawable/bg_glass_subtle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_percent="0.1388"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.226">
+
+        <TextView
+            android:id="@+id/launcherMainCurrentServerNum"
+            android:layout_width="33dp"
+            android:layout_height="33dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/launcher_server_badge_bg"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="#1"
+            android:textColor="@color/yellow"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/launcherMainCurrentServerName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="12dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.04"
+            android:maxLines="1"
+            android:shadowColor="#CC000000"
+            android:shadowDx="0"
+            android:shadowDy="1.2"
+            android:shadowRadius="4"
+            android:text="MOSCOW"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@id/launcherMainCurrentServerNum"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/serverOnlineDot"
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/dot_online_green"
+            app:layout_constraintStart_toStartOf="@id/launcherMainCurrentServerName"
+            app:layout_constraintTop_toBottomOf="@id/launcherMainCurrentServerName" />
+
+        <TextView
+            android:id="@+id/launcher_main_current_server_online_info"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:includeFontPadding="false"
+            android:letterSpacing="0.03"
+            android:maxLines="1"
+            android:shadowColor="#CC000000"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="3.5"
+            android:text="ОНЛАЙН: 0/1000"
+            android:textAllCaps="true"
+            android:textColor="#E6FFFFFF"
+            android:textSize="8sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toEndOf="@id/serverOnlineDot"
+            app:layout_constraintTop_toBottomOf="@id/launcherMainCurrentServerName" />
+
+        <ProgressBar
+            android:id="@+id/launcherMainCurrentServerProgress"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="105dp"
+            android:layout_height="5dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="4dp"
+            android:indeterminate="false"
+            android:max="1000"
+            android:progress="300"
+            android:progressDrawable="@drawable/launcher_server_progress"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toEndOf="@id/launcherMainCurrentServerNum"
+            app:layout_constraintTop_toBottomOf="@id/launcher_main_current_server_online_info" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/userLoginWrap"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.971"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.045">
+
+        <TextView
+            android:id="@+id/tvLoginBadge"
+            android:layout_width="103dp"
+            android:layout_height="25dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/launcher_login_badge_bg"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="ИГРОВОЙ ЛОГИН"
+            android:textAllCaps="true"
+            android:textColor="#1A1A1A"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@id/avatarCard"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvLoginValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:includeFontPadding="false"
+            android:text="bosinn_coder"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/avatarCard"
+            app:layout_constraintHorizontal_bias="0.707"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvLoginBadge"
+            app:layout_constraintVertical_bias="0.0" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/avatarCard"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/launcher_avatar_card_bg"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/launcherMainNewsTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:text="НОВОСТИ"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.0314"
+        app:layout_constraintHorizontal_bias="0.023"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.276"
+        app:layout_constraintWidth_percent="0.1843" />
+
+    <com.multirium.mobile.common.eliviya_view.PercentRecyclerView
+        android:id="@+id/launcherMainNewsRc"
+        android:layout_width="156dp"
+        android:layout_height="237dp"
+        android:layout_marginEnd="12dp"
+        android:fadeScrollbars="false"
+        android:orientation="vertical"
+        android:scrollbarAlwaysDrawVerticalTrack="true"
+        android:scrollbarStyle="insideInset"
+        android:scrollbarThumbVertical="@drawable/launcher_main_thumb"
+        android:scrollbarTrackVertical="@drawable/launcher_main_track"
+        android:scrollbars="vertical"
+        android:verticalScrollbarPosition="left"
+        app:itemHeightPercent="0.38"
+        app:itemWidthPercent="0.98"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideLeft"
+        app:layout_constraintHeight_percent="0.5755"
+        app:layout_constraintHorizontal_bias="0.466"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.706"
+        app:layout_constraintWidth_percent="0.2135"
+        app:marginBottomPercent="0.02"
+        app:marginLeftPercent="0.02" />
+
+    <ImageView
+        android:id="@+id/launcherMainShadow"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:alpha="0.6"
+        android:scaleType="fitXY"
+        android:scaleX="3.0"
+        android:scaleY="3.0"
+        android:src="@drawable/launcher_main_shadow"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/launcherMainGo"
+        app:layout_constraintEnd_toEndOf="@+id/launcherMainGo"
+        app:layout_constraintHeight_percent="0.0814"
+        app:layout_constraintStart_toStartOf="@+id/launcherMainGo"
+        app:layout_constraintTop_toTopOf="@+id/launcherMainGo" />
+
+    <TextView
+        android:id="@+id/launcherMainGo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/akrobat_bold"
+        android:gravity="center"
+        android:text="@string/launcher_main_go"
+        android:textColor="@color/white"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toTopOf="@+id/launcherMainPlayBtn"
+        app:layout_constraintEnd_toEndOf="@+id/launcherMainNewsRc"
+        app:layout_constraintStart_toStartOf="@+id/launcherMainNewsRc"
+        app:layout_constraintTop_toBottomOf="@+id/launcherMainNewsRc" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/launcherMainPlayBtn"
+        android:layout_width="178dp"
+        android:layout_height="57dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/launcher_btn_play_premium"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:letterSpacing="0.06"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:shadowColor="#B3000000"
+        android:shadowDx="0"
+        android:shadowDy="1.5"
+        android:shadowRadius="6"
+        android:stateListAnimator="@null"
+        android:text="@string/play"
+        android:textAllCaps="true"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/launcherMainMultiplierBg"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/launcher_main_multiplier_bg"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.1925"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.178" />
+
+    <com.multirium.mobile.common.custom_view.ColorizedTextView
+        android:id="@+id/launcherMainMultiplierText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:fontFamily="@font/akrobat_extra_bold"
+        android:text="{FFFFFF}Акция {AEE135}x2"
+        android:textAllCaps="true"
+        android:textSize="17sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/launcherMainMultiplierBg"
+        app:layout_constraintEnd_toEndOf="@+id/launcherMainMultiplierBg"
+        app:layout_constraintTop_toTopOf="@+id/launcherMainMultiplierBg" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/loader"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#e6000000"
+        android:clickable="true"
+        android:visibility="gone">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/loaderProgress"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.07"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.45"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/loader_screen_progress" />
+
+        <TextView
+            android:id="@+id/loaderTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:fontFamily="@font/akrobat_extra_bold"
+            android:text="оЖИДАНИЕ загрузки"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="@+id/loaderProgress"
+            app:layout_constraintStart_toStartOf="@+id/loaderProgress"
+            app:layout_constraintTop_toBottomOf="@+id/loaderProgress" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/accountControlScreen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/launcher_account_control_bg"
+        android:clickable="true"
+        android:visibility="gone">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/accountControlPopUp"
+            android:layout_width="236dp"
+            android:layout_height="wrap_content"
+            android:animateLayoutChanges="true"
+            android:background="@drawable/launcher_auth_pop_up_bg"
+            android:minHeight="151dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/accountControlExitButton"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginRight="6dp"
+                android:src="@drawable/launcher_control_exit_button"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/launcherControlTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/inter_bold"
+                android:text="Управление аккаунтом"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.09"
+                app:layout_constraintWidth_percent="0.871" />
+
+            <TextView
+                android:id="@+id/launcherControlDescription"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/inter_semi_bold"
+                android:text="Выберите действие"
+                android:textColor="#ffdedede"
+                android:textSize="7sp"
+                app:layout_constraintStart_toStartOf="@+id/launcherControlTitle"
+                app:layout_constraintTop_toBottomOf="@+id/launcherControlTitle"
+                app:layout_constraintWidth_percent="0.8705" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/controlButtonsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="10dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/launcherControlDescription">
+
+                <EditText
+                    android:id="@+id/changeLastNameBox"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/launcher_pop_up_control_bg"
+                    android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:hint="Введите фамилию"
+                    android:imeOptions="actionDone|flagNoFullscreen"
+                    android:inputType="textCapSentences"
+                    android:maxLength="11"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white15"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toTopOf="@+id/changeNickNameButt"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/changeFirstNameBox"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/changeNickNameButt"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/launcher_pop_up_control_bg"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="СОХРАНИТЬ"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    app:layout_constraintEnd_toEndOf="@+id/changeLastNameBox"
+                    app:layout_constraintStart_toStartOf="@+id/changeLastNameBox"
+                    app:layout_constraintTop_toTopOf="@+id/exitAccountButton"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <EditText
+                    android:id="@+id/changeFirstNameBox"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/launcher_pop_up_control_bg"
+                    android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:hint="Введите имя"
+                    android:imeOptions="actionDone|flagNoFullscreen"
+                    android:inputType="textCapSentences"
+                    android:maxLength="11"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white15"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <TextView
+                    android:id="@+id/changeNickNameButton"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/launcher_pop_up_control_bg"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="Сменить никнейм"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <TextView
+                    android:id="@+id/sendLogsButton"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/launcher_pop_up_control_bg"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="Отправить логи"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/changeNickNameButton"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <TextView
+                    android:id="@+id/exitAccountButton"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/launcher_pop_up_red_bg"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="Выйти из аккаунта"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/sendLogsButton"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <TextView
+                    android:id="@+id/reinstallGameButton"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/launcher_pop_up_red_bg"
+                    android:fontFamily="@font/akrobat_bold"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:text="Переустановить игру"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/sendLogsButton"
+                    app:layout_constraintWidth_percent="0.8705" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/resetPasswordPopUp"
+            android:layout_width="236dp"
+            android:layout_height="wrap_content"
+            android:animateLayoutChanges="true"
+            android:background="@drawable/launcher_auth_pop_up_bg"
+            android:minHeight="151dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/launcherLoginTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/inter_bold"
+                android:text="Смена пароля"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.09"
+                app:layout_constraintWidth_percent="0.871" />
+
+            <TextView
+                android:id="@+id/launcherLoginDescription"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/inter_semi_bold"
+                android:text="Заполните данные указанные в полях ниже"
+                android:textColor="#ffdedede"
+                android:textSize="7sp"
+                app:layout_constraintStart_toStartOf="@+id/launcherLoginTitle"
+                app:layout_constraintTop_toBottomOf="@+id/launcherLoginTitle"
+                app:layout_constraintWidth_percent="0.8705" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/inputContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="10dp"
+                app:layout_constraintBottom_toTopOf="@+id/popUpYesBtn"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/launcherLoginDescription">
+
+                <TextView
+                    android:id="@+id/launcherLoginInput"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/launcher_pop_up_input_bg"
+                    android:fontFamily="@font/inter_bold"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:paddingStart="32dp"
+                    android:paddingEnd="11dp"
+                    android:text="denny11"
+                    android:textColor="#ff9d9fa2"
+                    android:textSize="7sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintWidth_percent="0.8705" />
+
+                <ImageView
+                    android:id="@+id/launcherLoginIc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="17dp"
+                    android:layout_marginStart="10dp"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/launcher_human_disabled_pop_up_ic"
+                    app:layout_constraintBottom_toBottomOf="@+id/launcherLoginInput"
+                    app:layout_constraintDimensionRatio="1:1"
+                    app:layout_constraintStart_toStartOf="@+id/launcherLoginInput"
+                    app:layout_constraintTop_toTopOf="@+id/launcherLoginInput" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/passwordRow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="10dp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/launcherLoginInput">
+
+                    <EditText
+                        android:id="@+id/launcherPasswordInput"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:background="@drawable/launcher_pop_up_input_bg"
+                        android:fontFamily="@font/inter_bold"
+                        android:hint="Введите новый пароль"
+                        android:imeOptions="actionDone|flagNoExtractUi|flagNoFullscreen"
+                        android:inputType="textPassword"
+                        android:maxLines="1"
+                        android:paddingStart="32dp"
+                        android:paddingEnd="11dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white"
+                        android:textSize="7sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintWidth_percent="0.8705" />
+
+                    <ImageView
+                        android:id="@+id/launcherPasswordIc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="17dp"
+                        android:layout_marginStart="10dp"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/launcher_password_pop_up_ic"
+                        app:layout_constraintBottom_toBottomOf="@+id/launcherPasswordInput"
+                        app:layout_constraintDimensionRatio="1:1"
+                        app:layout_constraintStart_toStartOf="@+id/launcherPasswordInput"
+                        app:layout_constraintTop_toTopOf="@+id/launcherPasswordInput" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/repeatPasswordRow"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="10dp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/passwordRow">
+
+                    <EditText
+                        android:id="@+id/launcherRepeatPasswordInput"
+                        android:layout_width="0dp"
+                        android:layout_height="32dp"
+                        android:background="@drawable/launcher_pop_up_input_bg"
+                        android:fontFamily="@font/inter_bold"
+                        android:hint="Повторите новый пароль"
+                        android:imeOptions="actionDone|flagNoExtractUi|flagNoFullscreen"
+                        android:inputType="textPassword"
+                        android:maxLines="1"
+                        android:paddingStart="32dp"
+                        android:paddingEnd="11dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white"
+                        android:textSize="7sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintWidth_percent="0.8705" />
+
+                    <ImageView
+                        android:id="@+id/launcherRepeatPasswordIc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="17dp"
+                        android:layout_marginStart="10dp"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/launcher_password_pop_up_ic"
+                        app:layout_constraintBottom_toBottomOf="@+id/launcherRepeatPasswordInput"
+                        app:layout_constraintDimensionRatio="1:1"
+                        app:layout_constraintStart_toStartOf="@+id/launcherRepeatPasswordInput"
+                        app:layout_constraintTop_toTopOf="@+id/launcherRepeatPasswordInput" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@+id/popUpYesBtn"
+                android:layout_width="0dp"
+                android:layout_height="33dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/launcher_long_gold_btn"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:gravity="center"
+                android:text="Продолжить"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+                android:textColor="#ff4d3709"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintWidth_percent="0.481" />
+
+            <TextView
+                android:id="@+id/popUpNoBtn"
+                android:layout_width="0dp"
+                android:layout_height="33dp"
+                android:layout_marginEnd="15dp"
+                android:layout_marginBottom="14dp"
+                android:fontFamily="@font/akrobat_extra_bold"
+                android:gravity="center"
+                android:text="назад"
+                android:textAlignment="center"
+                android:textAllCaps="true"
+                android:textColor="#ffe3e3e3"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHeight_percent="0.2168"
+                app:layout_constraintWidth_percent="0.3974" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

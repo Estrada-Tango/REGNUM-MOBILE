@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chat_line" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:baselineAligned="false" android:layout_marginBottom="1dp"
+    android:background="@drawable/lr_chat_message_bg">
+    <TextView android:id="@+id/lr_chat_time" android:layout_width="wrap_content" android:layout_height="match_parent"
+        android:gravity="center" android:includeFontPadding="false" android:textColor="#FFFFFF" android:singleLine="true"
+        android:visibility="gone" android:textSize="9sp" tools:text="21:05:42" />
+    <View android:id="@+id/lr_chat_accent" android:layout_width="3dp" android:layout_height="match_parent" android:background="#FFFFFF" />
+    <com.multirium.mobile.gui.chat.ChatOutlineTextView android:id="@+id/chat_line_text" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+        android:fontFamily="@font/visby_round_cf_extra_bold" android:includeFontPadding="false" android:textColor="#FFFFFF"
+        android:shadowColor="#B0000000" android:shadowDx="0" android:shadowDy="1" android:shadowRadius="1.5"
+        android:paddingStart="4dp" android:paddingEnd="4dp" android:paddingTop="1dp" android:paddingBottom="1dp"
+        android:lineSpacingMultiplier="1.16" android:breakStrategy="simple" android:hyphenationFrequency="none" android:textSize="12sp" tools:text="Добро пожаловать на сервер!" />
+</LinearLayout>

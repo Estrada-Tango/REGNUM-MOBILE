@@ -1,0 +1,738 @@
+{
+  "source": "app-ver_release-release.apk (com.liverussia.cr 0.13.72)",
+  "catalogRecovered": false,
+  "reason": "APK contains GUI resources and deserializer, not the complete server catalogue. Model IDs and hidden prices are unverified.",
+  "observedScreenshotProducts": [
+    {
+      "name": "1 тыква",
+      "priceLC": 5
+    },
+    {
+      "name": "Плащ Азербайджана",
+      "priceLC": 2500
+    },
+    {
+      "name": "Флаг Азербайджана",
+      "priceLC": 750
+    }
+  ],
+  "resourceCount": 179,
+  "resources": [
+    {
+      "path": "assets/flutter_assets/assets/game/donate/cross.svg",
+      "size": 632
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_change_family_name.webp",
+      "size": 7194
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_change_sex.webp",
+      "size": 12322
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_changenick.webp",
+      "size": 7764
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_chips.webp",
+      "size": 6360
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_exp.webp",
+      "size": 24840
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_family_car_slot.webp",
+      "size": 14922
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_give_family.webp",
+      "size": 6216
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_gun.webp",
+      "size": 22250
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_lc.webp",
+      "size": 25820
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_main_bg.webp",
+      "size": 7758
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_medcard.webp",
+      "size": 6030
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_money.webp",
+      "size": 19998
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_put_money_bg.svg",
+      "size": 261
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_put_money_dialog_bg.svg",
+      "size": 701
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_put_money_dialog_input.svg",
+      "size": 666
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_accept_button.webp",
+      "size": 2582
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_back_button.webp",
+      "size": 4154
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_bg.webp",
+      "size": 12962
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_cross_icon.svg",
+      "size": 1232
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_exit_button.webp",
+      "size": 4760
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_item_bg.webp",
+      "size": 4720
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_item_selected_bg.webp",
+      "size": 2674
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_left_panel_bg.webp",
+      "size": 9502
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_left_panel_info.webp",
+      "size": 5286
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_star_icon.svg",
+      "size": 1385
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_text_hint_bg.webp",
+      "size": 740
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_usd_or_rub_bg.webp",
+      "size": 506
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_refill_usd_or_rub_selected_bg.webp",
+      "size": 362
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_sim.webp",
+      "size": 5282
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_veh_slot.webp",
+      "size": 10186
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_voen.webp",
+      "size": 8010
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_warn.webp",
+      "size": 2228
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/donate_zakon.webp",
+      "size": 18900
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/gif_waiting.webp",
+      "size": 17286
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/hud_logo_img.svg",
+      "size": 1687
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/ic_search.webp",
+      "size": 390
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/platinum_vip.svg",
+      "size": 8364
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_0.webp",
+      "size": 16026
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_1.webp",
+      "size": 22678
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_10.webp",
+      "size": 30968
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_2.webp",
+      "size": 16024
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_3.webp",
+      "size": 15174
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_4.webp",
+      "size": 19300
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_5.webp",
+      "size": 18702
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_6.webp",
+      "size": 27970
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_7.webp",
+      "size": 30610
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_8.webp",
+      "size": 35364
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/donate/treasure_9.webp",
+      "size": 31574
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/gif_waiting.webp",
+      "size": 17286
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/heart_icon.svg",
+      "size": 1571
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/hud_armor.svg",
+      "size": 1731
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/hud_satiety_icon.svg",
+      "size": 4819
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_adrenaline.webp",
+      "size": 5010
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_bascket.webp",
+      "size": 10978
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_bell.webp",
+      "size": 3378
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_blackpack6.webp",
+      "size": 10128
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_blydopovora.webp",
+      "size": 5360
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_bronzecoin.webp",
+      "size": 7806
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_burger.webp",
+      "size": 4650
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_canister.webp",
+      "size": 7868
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_cap4.webp",
+      "size": 12706
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_cap5.webp",
+      "size": 4022
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_cartofel_free.webp",
+      "size": 6354
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_close.webp",
+      "size": 1072
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_cooler.webp",
+      "size": 2316
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_domkrat.webp",
+      "size": 2420
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_drugs.webp",
+      "size": 6182
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_extit.svg",
+      "size": 1016
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_freon.webp",
+      "size": 3358
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_geforce_gtx_1660_ti.webp",
+      "size": 5870
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_geforce_rtx_3060_ti.webp",
+      "size": 3902
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_geforce_rtx_3090.webp",
+      "size": 5364
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_geforce_rtx_4090.webp",
+      "size": 4588
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_generator.webp",
+      "size": 3062
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_glass.webp",
+      "size": 64118
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_goldcoin.webp",
+      "size": 5496
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_heal.webp",
+      "size": 5714
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_icon_heart.webp",
+      "size": 1018
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_item_bg_light.webp",
+      "size": 18634
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_key.webp",
+      "size": 4870
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_key_chest.webp",
+      "size": 4648
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_key_dungeon.webp",
+      "size": 5712
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_laptop.webp",
+      "size": 4332
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_lebedka.webp",
+      "size": 2304
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_leika.webp",
+      "size": 20538
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_livegoldminer.webp",
+      "size": 3502
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask3.webp",
+      "size": 1756
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask8_1.webp",
+      "size": 10322
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask_dog.webp",
+      "size": 2040
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask_playboy.webp",
+      "size": 1542
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask_snowman.webp",
+      "size": 1408
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mask_tigr.webp",
+      "size": 2378
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_mp3.svg",
+      "size": 8789
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_nanochip.webp",
+      "size": 2914
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_ohlajdeniy.webp",
+      "size": 3610
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_oil.webp",
+      "size": 7162
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_ooler.webp",
+      "size": 2316
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_pack_false.webp",
+      "size": 10154
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_pack_true.webp",
+      "size": 12440
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_picklock.webp",
+      "size": 1938
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_pizza.webp",
+      "size": 9768
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_deities.webp",
+      "size": 3728
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_health.webp",
+      "size": 5298
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_infernal.webp",
+      "size": 3892
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_reputation.webp",
+      "size": 1920
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_satiety.webp",
+      "size": 4824
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_sylphs.webp",
+      "size": 4300
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_potion_wisdom.webp",
+      "size": 4004
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_repair.webp",
+      "size": 8000
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_rig.webp",
+      "size": 2496
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_rollers.svg",
+      "size": 4636
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_sabvyfer.svg",
+      "size": 3332
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_sandwith.webp",
+      "size": 4454
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_satiety_icon.webp",
+      "size": 1506
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_arbuz.webp",
+      "size": 12274
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_kapusta.webp",
+      "size": 11756
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_luk.webp",
+      "size": 13232
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_melon.webp",
+      "size": 12164
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_morkov.webp",
+      "size": 14206
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_ogurec.webp",
+      "size": 13382
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_perec.webp",
+      "size": 13654
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_seed_tomat.webp",
+      "size": 12016
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_silvercoin.webp",
+      "size": 10566
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_simcard.webp",
+      "size": 4928
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_smazka.webp",
+      "size": 3836
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_steel_arm.webp",
+      "size": 11408
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_taxi.webp",
+      "size": 2868
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_teplica.webp",
+      "size": 11388
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_teplica_big.webp",
+      "size": 10958
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_teplica_small.webp",
+      "size": 12810
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_tree.webp",
+      "size": 11012
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_ventilyachiya.webp",
+      "size": 4210
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/inv_wigs.webp",
+      "size": 6610
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_chervi.webp",
+      "size": 5630
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_katywka3.webp",
+      "size": 6048
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_krychok2.webp",
+      "size": 3240
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_krychok3.webp",
+      "size": 3960
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_krychok_gold.webp",
+      "size": 4478
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_krychok_lc.webp",
+      "size": 5728
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_leska2.webp",
+      "size": 5684
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_najivka_xleb.webp",
+      "size": 5306
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_oparishi.webp",
+      "size": 9634
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_ovod.webp",
+      "size": 12568
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_poplavok_lc.webp",
+      "size": 3978
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_vobler.webp",
+      "size": 7178
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_xleb.webp",
+      "size": 2438
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fish_ydochka_lc.webp",
+      "size": 6018
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_float.webp",
+      "size": 8936
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_katywka.webp",
+      "size": 7936
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_katywka2.webp",
+      "size": 9788
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_leska.webp",
+      "size": 4882
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_najivka.webp",
+      "size": 5426
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_rod1.webp",
+      "size": 4504
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_rod2.webp",
+      "size": 5376
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_rod3.webp",
+      "size": 3832
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_fishing_sadok.webp",
+      "size": 25964
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_forel.webp",
+      "size": 10666
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_goldfish.webp",
+      "size": 9662
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_gorbywa.webp",
+      "size": 8674
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_lacendra.webp",
+      "size": 5372
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_lew.webp",
+      "size": 9496
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_lososb.webp",
+      "size": 8246
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_makrel.webp",
+      "size": 6850
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_milk_lr.webp",
+      "size": 6186
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_plotva.webp",
+      "size": 7646
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_sazan.webp",
+      "size": 12822
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_semga.webp",
+      "size": 8236
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_shyka.webp",
+      "size": 11390
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_skymbriya.webp",
+      "size": 9410
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_som.webp",
+      "size": 7018
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_sydak.webp",
+      "size": 8024
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_treska.webp",
+      "size": 7106
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_inv_tynec.webp",
+      "size": 6902
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_medicaments.webp",
+      "size": 5288
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_sickle_gold.webp",
+      "size": 3424
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_sickle_steel.webp",
+      "size": 3040
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_tea.webp",
+      "size": 7202
+    },
+    {
+      "path": "assets/flutter_assets/assets/game/inventory/sprite_tire.webp",
+      "size": 12134
+    }
+  ]
+}

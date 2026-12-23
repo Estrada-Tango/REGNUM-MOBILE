@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp"/>
+            <gradient android:startColor="#ce0e03" android:endColor="#f75514" android:angle="0"/>
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="15dp" android:width="25dp" android:drawable="@drawable/gui43_br_button_vector_img"/>
+</layer-list>

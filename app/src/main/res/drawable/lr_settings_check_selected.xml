@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/lr_settings_check_on" />
+    <item android:drawable="@drawable/lr_settings_check" android:width="@dimen/lr_check_mark" android:height="@dimen/lr_check_mark" android:gravity="center" />
+</layer-list>

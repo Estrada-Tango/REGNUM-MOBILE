@@ -1,0 +1,22 @@
+<resources>
+    <dimen name="_13ssp">13.0sp</dimen>
+    <dimen name="_8ssp">8.0sp</dimen>
+    <dimen name="_1sdp">1.0dip</dimen>
+    <dimen name="_8sdp">8.0dip</dimen>
+    Numbers.java -->
+    <dimen name="_10sdp">10dp</dimen>
+    <dimen name="_12sdp">12dp</dimen>
+    <dimen name="_15sdp">15dp</dimen>
+    <dimen name="_20sdp">20dp</dimen>
+    <dimen name="_50sdp">50dp</dimen>
+    <dimen name="_55sdp">55dp</dimen>
+    <dimen name="_65sdp">65dp</dimen>
+    <dimen name="_70sdp">70dp</dimen>
+    <dimen name="_85sdp">85dp</dimen>
+    <dimen name="_100sdp">100dp</dimen>
+    <dimen name="_150sdp">150dp</dimen>
+    <dimen name="_190sdp">190dp</dimen>
+    <dimen name="_220sdp">220dp</dimen>
+    <dimen name="_230sdp">230dp</dimen>
+    <dimen name="_minus15sdp">-15dp</dimen>
+</resources>

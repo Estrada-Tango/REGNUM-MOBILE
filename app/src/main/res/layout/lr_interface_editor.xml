@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#A019202D" android:clickable="true" android:clipChildren="false" android:clipToPadding="false"
+    android:layoutDirection="ltr">
+    <FrameLayout android:id="@+id/lr_editor_frame" android:layout_width="1dp" android:layout_height="1dp"
+        android:background="@drawable/lr_editor_frame_bg" android:foreground="@drawable/lr_editor_frame_border"
+        android:clipChildren="false" android:clipToPadding="false">
+        <FrameLayout android:id="@+id/lr_editor_preview" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipChildren="false" android:clipToPadding="false" android:importantForAccessibility="noHideDescendants" />
+        <TextView android:id="@+id/lr_editor_counter" android:layout_width="1dp" android:layout_height="1dp"
+            android:background="@drawable/lr_editor_button_bg" android:gravity="center" android:text="1/2" android:textColor="#FFFFFF"
+            android:fontFamily="@font/manrope_bold" android:textSize="10sp" android:includeFontPadding="false" android:maxLines="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="5sp" android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp" />
+        <ImageView android:id="@+id/lr_editor_grip" android:layout_width="1dp" android:layout_height="1dp" android:background="@drawable/lr_editor_grip_bg"
+            android:src="@drawable/lr_editor_resize_icon" android:scaleType="centerInside" android:clickable="true" android:focusable="true" android:contentDescription="Изменить масштаб" />
+    </FrameLayout>
+    <ImageView android:id="@+id/lr_editor_previous" android:layout_width="1dp" android:layout_height="1dp"
+        android:background="@drawable/lr_editor_round_bg" android:src="@drawable/lr_editor_chevron_left" android:scaleType="centerInside" android:clickable="true" android:focusable="true" android:contentDescription="Предыдущий вариант" />
+    <ImageView android:id="@+id/lr_editor_next" android:layout_width="1dp" android:layout_height="1dp"
+        android:background="@drawable/lr_editor_round_bg" android:src="@drawable/lr_editor_chevron_right" android:scaleType="centerInside" android:clickable="true" android:focusable="true" android:contentDescription="Следующий вариант" />
+    <TextView android:id="@+id/lr_editor_apply" android:layout_width="1dp" android:layout_height="1dp"
+        android:gravity="center" android:background="@drawable/lr_editor_button_bg" android:text="ПРИМЕНИТЬ" android:textColor="#FFFFFF" android:fontFamily="@font/manrope_bold"
+        android:textSize="12sp" android:includeFontPadding="false" android:maxLines="1" android:clickable="true" android:focusable="true"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" />
+    <ImageView android:id="@+id/lr_editor_close" android:layout_width="1dp" android:layout_height="1dp"
+        android:background="@drawable/lr_editor_round_bg" android:src="@drawable/lr_editor_close_icon" android:scaleType="centerInside" android:clickable="true" android:focusable="true" android:contentDescription="Закрыть редактор" />
+</FrameLayout>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/settings_category_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/lr_settings_category_off" android:clickable="true" android:focusable="true">
+ <TextView android:id="@+id/settings_category_text" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="start|center_vertical" android:paddingStart="@dimen/lr_category_pad" android:textColor="#FFFFFF" android:textSize="@dimen/lr_category_text" android:fontFamily="@font/akrobat_extra_bold" android:includeFontPadding="false" android:maxLines="1"/>
+</FrameLayout>
